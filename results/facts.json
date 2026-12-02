@@ -1,0 +1,74 @@
+{
+ "summary": {
+  "S1 Island community (Kavaratti-type)": {
+   "default": [
+    "RO",
+    "PVRO",
+    "LTTD"
+   ],
+   "cost_only": [
+    "RO",
+    "PVRO",
+    "LTTD"
+   ]
+  },
+  "S2 Small island hamlet": {
+   "default": [
+    "RO",
+    "PVRO"
+   ],
+   "cost_only": [
+    "RO",
+    "PVRO"
+   ]
+  },
+  "S3 Inland brackish borewell": {
+   "default": [
+    "ED",
+    "RO",
+    "PVRO"
+   ],
+   "cost_only": [
+    "RO",
+    "ED",
+    "PVRO"
+   ]
+  },
+  "S4 Inland high-salinity well": {
+   "default": [
+    "RO",
+    "PVRO"
+   ],
+   "cost_only": [
+    "RO",
+    "PVRO"
+   ]
+  },
+  "S5 Off-grid inland village": {
+   "default": [
+    "PVRO"
+   ],
+   "cost_only": [
+    "PVRO"
+   ]
+  },
+  "S6 Single household (drinking)": {
+   "default": [
+    "PVRO",
+    "STILL"
+   ],
+   "cost_only": [
+    "PVRO",
+    "STILL"
+   ]
+  }
+ },
+ "facts": {
+  "cross_pv_tariff": 28.0,
+  "cross_lttd_tariff": null,
+  "lttd_breakeven_capex_factor": 0.4499999999999995,
+  "ed_cheaper_than_ro_from": null,
+  "ro_c_first": 56.779571038913524,
+  "ed_c_first": 80.29425831389707
+ }
+}
